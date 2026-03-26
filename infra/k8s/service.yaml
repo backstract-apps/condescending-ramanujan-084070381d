@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: condescending-ramanujan-084070381d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: condescending-ramanujan-084070381d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
